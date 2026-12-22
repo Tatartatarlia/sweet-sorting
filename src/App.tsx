@@ -328,9 +328,11 @@ export default function App() {
               <div className="cabinet-head">
                 <span>橱窗 {shelf.id + 1}</span>
                 {!unlockedShelf && (
-                  <em className="lock-label">再消除 {Math.max(shelf.lockedUntil - game.matches, 1)} 次解锁</em>
+                  <em className="head-badge">再消除 {Math.max(shelf.lockedUntil - game.matches, 1)} 次解锁</em>
                 )}
-                {unlockedShelf && shelf.layers.length > 2 && <em>还有 {shelf.layers.length - 1} 排</em>}
+                {unlockedShelf && shelf.layers.length > 2 && (
+                  <em className="head-badge">还有 {shelf.layers.length - 1} 排</em>
+                )}
               </div>
               {back && (
                 <div className="row back-row" aria-hidden="true">

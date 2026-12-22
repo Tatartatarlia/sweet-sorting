@@ -131,7 +131,7 @@ h1 {
   font-style: normal;
 }
 
-.cabinet-head .lock-label {
+.cabinet-head .head-badge {
   margin-left: 6px;
   padding: 1px 7px;
   border-radius: 999px;
@@ -371,7 +371,7 @@ h1 {
   .endless-board .slot { min-height: 48px; }
   .endless-board .cabinet { padding: 4px; }
   .endless-board .cabinet-head span { display: none; }
-  .endless-board .cabinet-head .lock-label {
+  .endless-board .cabinet-head .head-badge {
     margin-left: 0;
     font-size: 10px;
     padding: 1px 4px;
